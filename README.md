@@ -14,6 +14,16 @@ python app.py
 
 Open http://127.0.0.1:5000. The database is created as `question_papers.sqlite3` the first time the app starts.
 
+## Run the Streamlit interface
+
+After installing the requirements, run:
+
+```powershell
+python -m streamlit run streamlitapp.py
+```
+
+Open http://localhost:8501 to generate and download question papers.
+
 ## AI provider
 
 Without an API key the app uses its built-in syllabus-driven generator, so the complete flow works offline. To use an OpenAI-compatible chat-completions provider, configure:
